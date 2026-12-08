@@ -125,19 +125,6 @@ e * atan(x)
 pow(e, (-0.1 * x)) * sin(5 * x)
 ```
 
-## Planned Features
-
-- Equation parser
-- Text input system
-- Zooming
-- Panning
-- Function management system
-- FFT visualization
-- Sound wave analysis
-- Material property calculations
-- JSON-based formula database
-- Graph styling options
-
 ## Dependencies
 
 - C++17 or newer
